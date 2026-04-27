@@ -7,7 +7,7 @@
 const Auth = (() => {
   // Firebase config — replace with your project config
   const FIREBASE_CONFIG = {
-    apiKey: "AIzaSyC1bkTgnWiBFVmkBe_XjVS3Z9uUaNS_FPM",
+    apiKey: "Enter API key",
     authDomain: "volunteeros-app.firebaseapp.com",
     projectId: "volunteeros-app",
     storageBucket: "volunteeros-app.appspot.com",
