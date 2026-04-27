@@ -1,0 +1,14 @@
+{
+  "indexes": [
+    { "collectionGroup": "needs",    "queryScope": "COLLECTION", "fields": [{"fieldPath":"ngo_id","order":"ASCENDING"},{"fieldPath":"status","order":"ASCENDING"},{"fieldPath":"created_at","order":"DESCENDING"}] },
+    { "collectionGroup": "needs",    "queryScope": "COLLECTION", "fields": [{"fieldPath":"priority","order":"ASCENDING"},{"fieldPath":"status","order":"ASCENDING"},{"fieldPath":"created_at","order":"DESCENDING"}] },
+    { "collectionGroup": "needs",    "queryScope": "COLLECTION", "fields": [{"fieldPath":"district","order":"ASCENDING"},{"fieldPath":"status","order":"ASCENDING"}] },
+    { "collectionGroup": "needs",    "queryScope": "COLLECTION", "fields": [{"fieldPath":"category","order":"ASCENDING"},{"fieldPath":"priority","order":"ASCENDING"}] },
+    { "collectionGroup": "volunteers","queryScope":"COLLECTION", "fields": [{"fieldPath":"district","order":"ASCENDING"},{"fieldPath":"active","order":"ASCENDING"},{"fieldPath":"trust_rating","order":"DESCENDING"}] },
+    { "collectionGroup": "matches",  "queryScope": "COLLECTION", "fields": [{"fieldPath":"ngo_id","order":"ASCENDING"},{"fieldPath":"confirmed_at","order":"DESCENDING"}] },
+    { "collectionGroup": "matches",  "queryScope": "COLLECTION", "fields": [{"fieldPath":"volunteer_id","order":"ASCENDING"},{"fieldPath":"completed","order":"ASCENDING"}] },
+    { "collectionGroup": "alerts",   "queryScope": "COLLECTION", "fields": [{"fieldPath":"alert_type","order":"ASCENDING"},{"fieldPath":"sent_at","order":"DESCENDING"}] },
+    { "collectionGroup": "audit_log","queryScope": "COLLECTION", "fields": [{"fieldPath":"operation","order":"ASCENDING"},{"fieldPath":"timestamp","order":"DESCENDING"}] }
+  ],
+  "fieldOverrides": []
+}
